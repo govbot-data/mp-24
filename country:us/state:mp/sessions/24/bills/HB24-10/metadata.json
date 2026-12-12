@@ -149,10 +149,7 @@
   },
   "_processing": {
     "logs_latest_update": "2026-09-23T18:23:39Z",
-    "text_extraction_unavailable": {
-      "reason": "no_text_layer",
-      "checked_at": "2026-09-16T18:08:59.148652Z"
-    },
-    "text_extraction_latest_update": "2026-12-05T16:46:19.069314Z"
+    "text_extraction_latest_update": "2026-12-12T14:13:36.385359Z",
+    "text_extraction_from_logs_update": "2026-09-23T18:23:39Z"
   }
 }

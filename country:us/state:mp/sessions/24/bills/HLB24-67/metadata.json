@@ -55,6 +55,7 @@
     "division_id": "ocd-division/country:us/territory:mp"
   },
   "_processing": {
-    "text_extraction_latest_update": "2026-12-02T12:25:09.600134Z"
+    "text_extraction_latest_update": "2026-12-12T14:13:01.128773Z",
+    "text_extraction_from_logs_update": ""
   }
 }
