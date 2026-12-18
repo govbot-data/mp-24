@@ -95,7 +95,8 @@
     "logs_latest_update": "2026-09-03T17:48:22Z",
     "text_extraction_unavailable": {
       "reason": "no_text_layer",
-      "checked_at": "2026-12-03T15:16:33.056925Z"
+      "checked_at": "2026-12-18T17:03:34.964928Z",
+      "from_logs_update": "2026-09-03T17:48:22Z"
     }
   }
 }
