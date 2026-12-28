@@ -151,7 +151,7 @@
     "logs_latest_update": "2026-07-21T18:55:14Z",
     "text_extraction_unavailable": {
       "reason": "download_failed+no_text_layer",
-      "checked_at": "2026-12-13T05:38:37.918744Z",
+      "checked_at": "2026-12-28T18:50:41.547593Z",
       "from_logs_update": "2026-07-21T18:55:14Z"
     }
   }
