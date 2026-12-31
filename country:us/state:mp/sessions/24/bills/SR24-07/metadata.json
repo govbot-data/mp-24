@@ -83,8 +83,9 @@
     "logs_latest_update": "2026-09-02T17:51:39Z",
     "text_extraction_unavailable": {
       "reason": "no_text_layer",
-      "checked_at": "2026-12-16T18:47:16.855597Z",
-      "from_logs_update": "2026-09-02T17:51:39Z"
+      "checked_at": "2026-12-31T19:13:54.110009Z",
+      "from_logs_update": "2026-09-02T17:51:39Z",
+      "from_content_update": ""
     }
   }
 }
