@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-7 (HD1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/SCR24-007%20FFA%20(SJR%2024-01)%20%5BA-5-15-2025%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:48:50.714219Z",
       "from_logs_update": "2026-07-21T18:55:13Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

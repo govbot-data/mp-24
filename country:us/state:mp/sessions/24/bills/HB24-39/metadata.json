@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-21",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-021%20JGO%20(HB%2024-39%20Treatment%20Program%20Enforcement%20Officers)%20.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-11-27T20:11:44Z",
     "text_extraction_latest_update": "2026-12-12T14:14:07.172628Z",
-    "text_extraction_from_logs_update": "2026-11-27T20:11:44Z"
+    "text_extraction_from_logs_update": "2026-11-27T20:11:44Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

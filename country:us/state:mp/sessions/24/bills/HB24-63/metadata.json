@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report SCR 24-59",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-59%20re%20HB%2024-63%203%25%20Construction%20Tax%20adopted.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T05:01:37Z",
     "text_extraction_latest_update": "2026-12-12T14:13:50.910431Z",
-    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z"
+    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

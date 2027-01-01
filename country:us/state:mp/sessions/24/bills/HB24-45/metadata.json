@@ -100,7 +100,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-26",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-026%20WM%20(HB%2024-45%20PL%2021-10%20Sec%202G%20Rota%20Mayor%20Ops%20Reprog%20%2450K)%20%5BA-8-29-2025%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -118,6 +130,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T05:01:37Z",
     "text_extraction_latest_update": "2026-12-12T14:12:49.156077Z",
-    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z"
+    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

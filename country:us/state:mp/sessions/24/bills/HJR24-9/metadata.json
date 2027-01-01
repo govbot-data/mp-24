@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report SCR 24-33",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-33%20re%20HJR%2024-09%20Cease%20and%20desist%20on%20EO%2014324.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -94,6 +106,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T05:01:37Z",
     "text_extraction_latest_update": "2026-12-12T14:14:11.261327Z",
-    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z"
+    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

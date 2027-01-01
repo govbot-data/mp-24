@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report A-24-88 on 8/14/26",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-88%20re%20SB%2024-33%20To%20rename%20Commissioner%20to%20Fire%20Chief.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-18T17:03:29.670595Z",
       "from_logs_update": "2026-09-03T17:48:22Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

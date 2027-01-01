@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report [HD1]",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-061%20JGO%20(HB%2024-66%20Public%20Procurement%20Integrity%20and%20Advisor%20Accountability%20Act%20of%202025)%20%5BA-7-28-2026%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-02T17:51:39Z",
     "text_extraction_latest_update": "2026-12-12T14:13:53.909618Z",
-    "text_extraction_from_logs_update": "2026-09-02T17:51:39Z"
+    "text_extraction_from_logs_update": "2026-09-02T17:51:39Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

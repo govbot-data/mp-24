@@ -123,7 +123,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report A-24-52 on 02/04/26",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-52%20re%20%20SB%2024-38%20Jose%20Camacho%20Sablan%20Boating%20Safety%20Station.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [
     {
       "publication": "MP Public Laws",
@@ -150,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-03T17:48:22Z",
     "text_extraction_latest_update": "2026-12-12T14:13:26.358801Z",
-    "text_extraction_from_logs_update": "2026-09-03T17:48:22Z"
+    "text_extraction_from_logs_update": "2026-09-03T17:48:22Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

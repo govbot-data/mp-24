@@ -111,7 +111,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report CCR 24-5 [SD1 CCS1]",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/b-CCR24-005%20(HB%2024-096%20SD1%20(CCS1)%20Appropriate%20%24960%2C235.74%20Tobacco%20Settlement%20Fund-MVA).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [
     {
       "publication": "MP Public Laws",
@@ -138,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-31T19:57:11Z",
     "text_extraction_latest_update": "2026-12-12T14:13:05.240063Z",
-    "text_extraction_from_logs_update": "2026-08-31T19:57:11Z"
+    "text_extraction_from_logs_update": "2026-08-31T19:57:11Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

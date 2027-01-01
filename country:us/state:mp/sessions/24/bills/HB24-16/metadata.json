@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report 24-19",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-019%20JGO%20(HB%2024-16%20Kinship%20Placement)%20.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:50:19.919009Z",
       "from_logs_update": "2026-07-26T05:01:37Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

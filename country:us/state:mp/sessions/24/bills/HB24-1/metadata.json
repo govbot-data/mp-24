@@ -123,7 +123,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-4 (HS1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/SCR24-004%20JGO%20(HB%2024-1%20SAM%20Bill).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report 24-18",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/24-18%20re%20HB%2024-1%20HS1%20Sexual%20abuse%20assault%20of%20minors%20adopted.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [
     {
       "publication": "MP Public Laws",
@@ -150,6 +173,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-21T18:55:14Z",
     "text_extraction_latest_update": "2026-12-12T14:13:55.224358Z",
-    "text_extraction_from_logs_update": "2026-07-21T18:55:14Z"
+    "text_extraction_from_logs_update": "2026-07-21T18:55:14Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

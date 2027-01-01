@@ -100,7 +100,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report 24-12",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/SCR24-012%20COMMERCE%20(HB%2024-13%20Amend%20Fee%20Structure%20for%20the%20Office%20of%20Registrar%20of%20Corporations%20%26%20Remove%20Daily%20Penalty%20Fees)%20%5BA-7-14-2025%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report SCR 24-60 (HD1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-60%20re%20HB%2024-13%2C%20HD1%20Amend%20fee%20structure%20DOC.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -121,6 +144,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:48:58.615990Z",
       "from_logs_update": "2026-07-26T05:01:37Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

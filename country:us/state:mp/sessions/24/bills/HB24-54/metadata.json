@@ -123,7 +123,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report SCR 24-34",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-34%20re%20HB%2024-54%20EligibilityMilitary%20leave%20hours%20adopted%20111725.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [
     {
       "publication": "MP Public Laws",
@@ -150,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T05:01:37Z",
     "text_extraction_latest_update": "2026-12-12T14:13:05.926775Z",
-    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z"
+    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

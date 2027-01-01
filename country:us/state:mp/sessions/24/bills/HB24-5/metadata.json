@@ -100,7 +100,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report 24-23",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-023%20JGO%20(HB%2024-5%20To%20establish%20provisions%20for%20jaywalking).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report SCR 24-95 (SS1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-95%20re%20HB%2024-05%20HD1%20Provisions%20for%20jaywalking.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -121,6 +144,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:52:49.318048Z",
       "from_logs_update": "2026-10-08T19:48:58Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

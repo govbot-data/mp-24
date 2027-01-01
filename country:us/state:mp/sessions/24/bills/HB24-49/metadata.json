@@ -100,7 +100,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-34",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-034%20JGO%20(HB%2024-49%20Enhanced%20911%20Emergency%20System)%20%5BA-9-9-2025%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report A-24-71",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-71%20re%20HB%2024-49%20CNMI%20Next%20Gen%20911%20pending%20adoption.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -118,6 +141,7 @@
   "_processing": {
     "logs_latest_update": "2026-07-26T05:01:37Z",
     "text_extraction_latest_update": "2026-12-12T14:12:52.146383Z",
-    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z"
+    "text_extraction_from_logs_update": "2026-07-26T05:01:37Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

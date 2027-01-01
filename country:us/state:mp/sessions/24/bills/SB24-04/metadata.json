@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report A-24-08 on 6/23/25",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/24-08%20re%20SB%2024-04%20Chamorro%20and%20Carolinian%20language%20062325.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -109,6 +121,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:51:32.736461Z",
       "from_logs_update": "2026-07-21T18:55:13Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

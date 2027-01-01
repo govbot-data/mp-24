@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report A-24-80 on 08/14/26",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-80%20re%20SB%2024-53%20AG%20on%20subpoenas%20ADOPTED%20081426.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -109,6 +121,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:51:25.957283Z",
       "from_logs_update": "2026-09-23T18:23:39Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

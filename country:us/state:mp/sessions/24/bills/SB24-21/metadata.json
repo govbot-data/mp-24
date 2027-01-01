@@ -100,7 +100,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-52 (HD1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-052%20JGO%20(SB%2024-21%20Release%20of%20liability%2C%20vehicles)%20%5BA-5-22-2026%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report A-24-17",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/24-17%20re%20SB%2024-21%20Notice%20of%20Transfer%20pending%20adoption%201.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -121,6 +144,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-18T17:03:32.463668Z",
       "from_logs_update": "2026-09-03T17:48:22Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

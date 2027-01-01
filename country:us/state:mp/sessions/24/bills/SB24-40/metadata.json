@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report A-24-53 on 02/04/26",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-53%20re%20SB%2024-40%20DPS%20Rules%20%26%20Regs%20-%20Commercial%20Vehicles.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:51:36.581592Z",
       "from_logs_update": "2026-07-21T18:55:13Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

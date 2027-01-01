@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "Senate Committee Report SCR 24-70 (SD1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-70%20re%20SB%2024-25%20CEDA%20amended%20pending%20adoption.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:50:16.094886Z",
       "from_logs_update": "2026-07-21T18:55:14Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

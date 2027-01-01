@@ -100,7 +100,30 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-60",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-060%20JGO%20(SB%2024-48%20To%20establish%20a%20Division%20of%20Customs%20and%20Biosecurity%20within%20the%20Department%20of%20Finance)%20%5BA-7-28-2026%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Senate Committee Report SCR 24-78",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/24-78%20re%20SB%2024-48%20Custom%20and%20Biosecurity%20within%20DOF.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -121,6 +144,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-18T17:03:28.002753Z",
       "from_logs_update": "2026-09-03T17:48:22Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-59",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-059%20JGO%20(HB%2024-99%20Theft%20of%20Utility%20Services%20Permissive%20Inference%20of%20Intent%20Amend%206%20CMC%201609)%20%5BA-7-28-2026%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-02T17:51:39Z",
     "text_extraction_latest_update": "2026-12-12T14:13:50.700480Z",
-    "text_extraction_from_logs_update": "2026-09-02T17:51:39Z"
+    "text_extraction_from_logs_update": "2026-09-02T17:51:39Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

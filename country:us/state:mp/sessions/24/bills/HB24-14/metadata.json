@@ -76,7 +76,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report SCR 24-2 (JGO)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/23rd%20update/SCR24-002%20JGO%20(HB%2024-14%20OFIC%20Establishment%202025)%20%5BA-5-15-2025%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -97,6 +109,7 @@
       "reason": "no_text_layer",
       "checked_at": "2026-12-28T18:51:09.805703Z",
       "from_logs_update": "2026-07-26T05:01:37Z"
-    }
+    },
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

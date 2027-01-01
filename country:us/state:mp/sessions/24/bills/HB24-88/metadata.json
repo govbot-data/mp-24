@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report Jnt.SCR 24-1",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/JNTSCR24-001%20JGO%26T%26I%20(HB%2024-87%20CUC-Independent%20Valuation%20Oversight%20Ratepayer%20Protection)%20%5BA-3-18-2026%5D.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-09-01T17:48:39Z",
     "text_extraction_latest_update": "2026-12-12T14:13:59.812333Z",
-    "text_extraction_from_logs_update": "2026-09-01T17:48:39Z"
+    "text_extraction_from_logs_update": "2026-09-01T17:48:39Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

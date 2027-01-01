@@ -88,7 +88,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report 24-50",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/SCR24-050%20WM%20(HB%2024-92%20Appropriation%E2%80%94PL24-20%20Funds%20for%20CNMI%20Soil%20%26%20Water%20Conservation%20Districts%20(%2463%2C000)).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [],
   "sources": [
     {
@@ -106,6 +118,7 @@
   "_processing": {
     "logs_latest_update": "2026-08-28T23:32:39Z",
     "text_extraction_latest_update": "2026-12-12T14:12:48.598748Z",
-    "text_extraction_from_logs_update": "2026-08-28T23:32:39Z"
+    "text_extraction_from_logs_update": "2026-08-28T23:32:39Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }

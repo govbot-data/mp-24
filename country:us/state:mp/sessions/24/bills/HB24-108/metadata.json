@@ -123,7 +123,19 @@
       "classification": ""
     }
   ],
-  "documents": [],
+  "documents": [
+    {
+      "note": "House Committee Report CCR 24-7 (HS1 SD1 CCS1)",
+      "links": [
+        {
+          "url": "https://cnmileg.net/documents/files/24TH%20UPDATE/b-CCR24-007%20(HB%2024-108%20HS1%20SD1%20(CCS1)%20FY%202027%20BUDGET%20ACT).pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "citations": [
     {
       "publication": "MP Public Laws",
@@ -150,6 +162,7 @@
   "_processing": {
     "logs_latest_update": "2026-10-08T19:48:58Z",
     "text_extraction_latest_update": "2026-12-12T14:13:58.371240Z",
-    "text_extraction_from_logs_update": "2026-10-08T19:48:58Z"
+    "text_extraction_from_logs_update": "2026-10-08T19:48:58Z",
+    "content_latest_update": "2027-01-01T03:57:26Z"
   }
 }
