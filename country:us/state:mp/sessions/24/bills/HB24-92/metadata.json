@@ -120,6 +120,7 @@
     "text_extraction_latest_update": "2027-01-01T03:59:44.069800Z",
     "text_extraction_from_logs_update": "2026-08-28T23:32:39Z",
     "content_latest_update": "2027-01-01T03:57:26Z",
-    "text_extraction_from_content_update": "2027-01-01T03:57:26Z"
+    "text_extraction_from_content_update": "2027-01-01T03:57:26Z",
+    "substance_rebuild": "mp:2027-01-01-mp-committee-report"
   }
 }

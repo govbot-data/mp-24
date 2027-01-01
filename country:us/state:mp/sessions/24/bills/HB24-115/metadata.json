@@ -150,6 +150,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-10T05:02:15Z",
     "text_extraction_latest_update": "2026-12-12T14:13:21.299799Z",
-    "text_extraction_from_logs_update": "2026-12-10T05:02:15Z"
+    "text_extraction_from_logs_update": "2026-12-10T05:02:15Z",
+    "substance_rebuild": "mp:2027-01-01-mp-committee-report"
   }
 }

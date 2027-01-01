@@ -117,6 +117,8 @@
   "_processing": {
     "logs_latest_update": "2026-09-01T17:48:39Z",
     "text_extraction_latest_update": "2026-12-12T14:14:01.806531Z",
-    "text_extraction_from_logs_update": "2026-09-01T17:48:39Z"
+    "text_extraction_from_logs_update": "2026-09-01T17:48:39Z",
+    "text_extraction_from_content_update": "versions-not-held",
+    "substance_rebuild": "mp:2027-01-01-mp-committee-report"
   }
 }

@@ -93,6 +93,7 @@
   "_processing": {
     "logs_latest_update": "2026-12-02T12:23:33Z",
     "text_extraction_latest_update": "2026-12-12T14:13:29.318207Z",
-    "text_extraction_from_logs_update": "2026-12-02T12:23:33Z"
+    "text_extraction_from_logs_update": "2026-12-02T12:23:33Z",
+    "substance_rebuild": "mp:2027-01-01-mp-committee-report"
   }
 }

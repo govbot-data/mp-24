@@ -121,6 +121,7 @@
       "reason": "download_failed",
       "checked_at": "2026-12-27T15:13:26.512940Z",
       "from_logs_update": "2026-12-10T05:02:15Z"
-    }
+    },
+    "substance_rebuild": "mp:2027-01-01-mp-committee-report"
   }
 }
